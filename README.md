@@ -1,42 +1,214 @@
-Project Title
-Online Code Judge Platform — Full Stack Web Application
 
-One-Line Summary
-Built a full-stack online coding judge platform with JWT-secured REST APIs, 100 curated problems, and a real-time code submission interface supporting 20 programming languages.
 
-Tech Stack (for Skills section)
-Java Spring Boot Spring Security JWT MySQL Hibernate/JPA React.js Axios REST API CSS3
+Online Code Judge Platform
 
-Project Bullet Points (for Resume)
-Developed a full-stack Online Code Judge platform using Spring Boot (backend) and React.js (frontend) with MySQL as the database
+🚀 A LeetCode-inspired full-stack online coding judge platform built with Spring Boot, React.js, and MySQL. The platform provides secure JWT-based authentication, coding problem management, code submission functionality, and support for multiple programming languages through an intuitive dark-themed user interface.
 
-Implemented JWT-based authentication with Spring Security for secure user registration, login, and protected API routes
+🔗 Repository
 
-Designed and built REST APIs for problem management, user submissions, and authentication with role-based access control (USER / ADMIN)
+GitHub: https://github.com/SiddhantGodse9096/Online-Code-Judge-Platform
 
-Created a responsive dark-themed UI with custom CSS, gradient animations, and a split-panel code editor supporting 20 programming languages (Java, Python, C++, Go, Rust, Kotlin, etc.)
+📌 Features
+Authentication & Security
+JWT-based Authentication
+Secure User Registration & Login
+Spring Security Integration
+Stateless Session Management
+Protected API Routes
+Role-Based Access Control (USER / ADMIN)
+Coding Platform
+100 Curated Coding Problems
+Easy, Medium, and Hard Difficulty Levels
+Search and Filter Functionality
+Problem Details & Description View
+Code Submission Interface
+Real-Time Coding Experience
+Multi-Language Support
 
-Seeded the platform with 100 curated coding problems across Easy, Medium, and Hard difficulty levels with search and filter functionality
+Supports 20 Programming Languages, including:
 
-Designed a normalized MySQL schema with 3 core tables (users, problems, submissions) with foreign key relationships
-
-Integrated Axios with JWT interceptor for seamless authenticated API calls from the frontend
-
-GitHub Description (one paragraph)
-A LeetCode-inspired Online Code Judge built with Spring Boot, React, and MySQL. Features JWT authentication, 100 coding problems across 3 difficulty levels, and a dark-themed split-panel code editor supporting 20 programming languages including Java, Python, C++, Go, Rust, and more.
-
-Key Numbers to Highlight
-Metric	Value
-Problems	100
+Java
+Python
+C++
+C
+JavaScript
+TypeScript
+Go
+Rust
+Kotlin
+Swift
+PHP
+Ruby
+Scala
+Dart
+C#
+R
+Perl
+Lua
+Haskell
+Bash
+User Interface
+Modern Dark Theme
+Responsive Design
+Split-Panel Code Editor
+Gradient Animations
+Mobile-Friendly Layout
+🛠 Tech Stack
+Backend
+Java
+Spring Boot
+Spring Security
+JWT Authentication
+Hibernate / JPA
+REST APIs
+Frontend
+React.js
+Axios
+CSS3
+Responsive UI Design
+Database
+MySQL
+📊 Project Statistics
+Metric	ValueCoding Problems	100
 Languages Supported	20
 REST API Endpoints	8+
-Auth Method	JWT (stateless)
-DB Tables	3
-Tips
-Add a GitHub link — push this project to GitHub and link it
+Database Tables	3
+Authentication	JWT
+User Roles	USER / ADMIN
+🗄 Database Schema
+Users
 
-Add a screenshot of the dark UI if submitting a portfolio
+Stores user account information.
 
-List it under Projects section, not experience
+Problems
 
-Mention it as a personal/self-built project
+Stores coding problem details and difficulty levels.
+
+Submissions
+
+Stores user code submissions and submission history.
+
+Relationships
+One User → Many Submissions
+One Problem → Many Submissions
+Foreign Key Constraints Implemented
+🔧 REST APIs
+Authentication APIs
+POST /api/auth/register
+POST /api/auth/login
+Problem APIs
+GET /api/problems
+GET /api/problems/{id}
+POST /api/problems
+PUT /api/problems/{id}
+DELETE /api/problems/{id}
+Submission APIs
+POST /api/submissions
+GET /api/submissions/user
+📁 Project Structure
+Online-Code-Judge-Platform/
+│
+├── backend/
+│   ├── controller/
+│   ├── service/
+│   ├── repository/
+│   ├── model/
+│   ├── security/
+│   └── config/
+│
+├── frontend/
+│   ├── src/
+│   │   ├── components/
+│   │   ├── pages/
+│   │   ├── services/
+│   │   └── styles/
+│
+├── database/
+│
+└── README.md
+
+🚀 Getting Started
+Prerequisites
+Java 17+
+Node.js 18+
+MySQL 8+
+Maven
+Backend Setup
+git clone https://github.com/SiddhantGodse9096/Online-Code-Judge-Platform.git
+
+cd Online-Code-Judge-Platform/backend
+
+
+Configure MySQL database in:
+
+application.properties
+
+
+Run the backend:
+
+mvn spring-boot:run
+
+
+Backend runs on:
+
+http://localhost:8080
+
+Frontend Setup
+cd frontend
+
+npm install
+
+npm start
+
+
+Frontend runs on:
+
+http://localhost:3000
+
+🔐 Security Implementation
+JWT Token Authentication
+Password Encryption
+Protected Endpoints
+Spring Security Filters
+Role-Based Authorization
+Stateless Authentication Architecture
+📷 Screenshots
+
+<img width="1797" height="885" alt="image" src="https://github.com/user-attachments/assets/91f2240f-13e1-49cb-a982-cdf1a38211f5" />
+
+🎯 Learning Outcomes
+
+Through this project, I gained hands-on experience in:
+
+Full-Stack Development
+REST API Design
+Spring Security
+JWT Authentication
+Database Modeling
+React State Management
+Secure Client-Server Communication
+Role-Based Access Control
+Production-Level Application Structure
+👨‍💻 Author
+
+Siddhant Godse
+
+GitHub: https://github.com/SiddhantGodse9096
+LinkedIn: Add your LinkedIn profile link here
+⭐ Future Enhancements
+Online Code Execution Engine
+Test Case Evaluation System
+Contest Module
+Leaderboards
+User Rankings
+Discussion Forum
+AI Code Review Suggestions
+Docker Deployment
+Kubernetes Support
+📄 License
+
+This project is developed for educational and portfolio purposes.
+
+⭐ If you found this project useful, consider giving it a star on GitHub!
+
+Built with Spring Boot, React.js, MySQL, and a passion for coding. 🚀
